@@ -10,4 +10,5 @@ Wiki stranica projektnog zadatka Tima 1 iz Softverskog Inženjeringa.
 - D'Agostino Giovanni
 
 
- [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/wiki/Intervju)
+
+[Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/wiki/Intervju)
