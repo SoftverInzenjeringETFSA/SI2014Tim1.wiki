@@ -1,4 +1,4 @@
-Wiki stranica projektnog zadatka Tima 1 iz Softverskog Inženjeringa.
+Wiki stranica Tima 1 za projektni zadatak iz Softverskog Inženjeringa.
 
 Članovi tima:
 - Agić Lejla
