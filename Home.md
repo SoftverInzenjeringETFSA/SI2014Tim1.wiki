@@ -12,3 +12,5 @@ Wiki stranica Tima 1 za projektni zadatak iz Softverskog Inženjeringa.
 
 
 [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/wiki/Intervju)
+
+[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/Ponuda.pdf)
