@@ -13,6 +13,10 @@ Wiki stranica Tima 1 za projektni zadatak iz Softverskog Inženjeringa.
 
 [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/wiki/Intervju)
 
-[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/Ponuda.pdf)
+[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/Ponuda-v1.1.pdf)
 
-[SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/SRS.pdf)
+[SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/SRS-v1.1.pdf)
+
+[Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/Dizajn_sistema.pdf)
+
+[Specifikacija korisničkog interfjesa](https://github.com/SoftverInzenjeringETFSA/SI2014Tim1/blob/master/Specifikacija_korisnickog_interfejsa.pdf)
