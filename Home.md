@@ -7,7 +7,6 @@ Wiki stranica Tima 1 za projektni zadatak iz Softverskog Inženjeringa.
 - Beganović Benjamin
 - Bešić Arnela
 - Čilić Zlatan
-- D'Agostino Giovanni
 
 
 
